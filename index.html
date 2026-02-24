@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — DOM Structure Visualizer</title>
+  <style>
+    /* ===== RESET ===== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ===== BASE ===== */
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #2c2c3a;
+      background: #f4f5fb;
+      min-height: 100vh;
+    }
+
+    /* ===== LAYOUT ===== */
+    .page-wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* ===== HEADER ===== */
+    .page-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .page-header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 8px;
+    }
+
+    .page-header .subtitle {
+      font-size: 15px;
+      color: #666;
+      font-weight: 400;
+    }
+
+    .page-header .ext-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 8px 16px;
+      background: linear-gradient(135deg, #2196F3 0%, #1565C0 100%);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* ===== CONTENT CARD ===== */
+    .content-card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      margin-bottom: 24px;
+    }
+
+    .content-card h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #f0f0f5;
+    }
+
+    .content-card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #333;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    .content-card p {
+      margin-bottom: 12px;
+      color: #444;
+    }
+
+    .content-card ul {
+      margin: 8px 0 16px 24px;
+      color: #444;
+    }
+
+    .content-card ul li {
+      margin-bottom: 6px;
+    }
+
+    .content-card strong {
+      color: #1a1a2e;
+    }
+
+    .highlight-box {
+      background: #E8F5E9;
+      border-left: 4px solid #4CAF50;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-weight: 500;
+      color: #2E7D32;
+    }
+
+    .highlight-box.blue {
+      background: #E3F2FD;
+      border-left-color: #2196F3;
+      color: #1565C0;
+    }
+
+    /* ===== FOOTER ===== */
+    .page-footer {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #e0e0e5;
+      margin-top: 16px;
+    }
+
+    .page-footer p {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 8px;
+    }
+
+    .page-footer a {
+      color: #2196F3;
+      text-decoration: underline;
+      transition: color 0.15s ease;
+    }
+
+    .page-footer a:hover {
+      color: #1565C0;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 600px) {
+      .page-wrapper {
+        padding: 24px 16px 60px;
+      }
+
+      .content-card {
+        padding: 24px 20px;
+      }
+
+      .page-header h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="page-header">
+      <div class="ext-badge">🔍 DOM Structure Visualizer</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Last updated: 2026-02-23</p>
+    </header>
+
+    <!-- Summary -->
+    <div class="content-card">
+      <h2>Summary</h2>
+      <div class="highlight-box">
+        🔒 <strong>DOM Structure Visualizer does not collect, store, transmit, or share any personal data or browsing information.</strong>
+      </div>
+      <p>This extension is designed with privacy as a core principle. It operates entirely on your local machine and never communicates with any external servers.</p>
+    </div>
+
+    <!-- Data Collection -->
+    <div class="content-card">
+      <h2>Data Collection</h2>
+      <p><strong>We collect absolutely no data.</strong> Specifically:</p>
+      <ul>
+        <li><strong>No personal information</strong> — We do not collect names, email addresses, or any identifying information.</li>
+        <li><strong>No browsing data</strong> — We do not track which websites you visit, what you click on, or any browsing behavior.</li>
+        <li><strong>No analytics</strong> — We do not use any analytics services, tracking pixels, or telemetry.</li>
+        <li><strong>No cookies</strong> — We do not set or read any cookies.</li>
+        <li><strong>No network requests</strong> — The extension makes zero network requests. It never sends data anywhere.</li>
+      </ul>
+    </div>
+
+    <!-- How It Works -->
+    <div class="content-card">
+      <h2>How the Extension Works</h2>
+      <p>DOM Structure Visualizer works entirely locally within your browser:</p>
+      <ul>
+        <li><strong>Content Script:</strong> When enabled, the extension injects a content script into web pages that listens for mouse events. When you hover over an element, it adds visual CSS outlines and labels to highlight the DOM structure. All processing happens in your browser — no data leaves your device.</li>
+        <li><strong>Settings Storage:</strong> Your preferences (toggle state, color scheme, depth settings) are stored locally using Chrome's <code>chrome.storage.local</code> API. This data never leaves your browser and is not synced to any server.</li>
+        <li><strong>No Background Connections:</strong> The background service worker only handles internal messaging between the popup and content scripts. It makes no network requests.</li>
+      </ul>
+      <div class="highlight-box blue">
+        💡 You can verify this yourself — the extension's source code is fully open source. Feel free to inspect the code to confirm that no network requests or data collection exist.
+      </div>
+    </div>
+
+    <!-- Permissions -->
+    <div class="content-card">
+      <h2>Permissions Explained</h2>
+      <p>The extension requires the following browser permissions:</p>
+      <ul>
+        <li><strong><code>activeTab</code></strong> — Allows the extension to interact with the currently active tab when you activate it. This is used to inject the DOM highlighting functionality.</li>
+        <li><strong><code>storage</code></strong> — Allows the extension to save your preferences (like color scheme, depth settings, and enabled state) locally on your device.</li>
+      </ul>
+      <p>These are the minimum permissions required for the extension to function. We do not request any permissions beyond what is necessary.</p>
+    </div>
+
+    <!-- Third Parties -->
+    <div class="content-card">
+      <h2>Third-Party Services</h2>
+      <p><strong>None.</strong> This extension does not integrate with, connect to, or use any third-party services, APIs, SDKs, or libraries that collect data.</p>
+    </div>
+
+    <!-- Open Source -->
+    <div class="content-card">
+      <h2>Open Source & License</h2>
+      <p>DOM Structure Visualizer is free and open source software, released under the <strong>MIT License</strong>.</p>
+      <p>The complete source code is available on GitHub for anyone to inspect, audit, fork, or contribute to:</p>
+      <p><a href="https://github.com/e8013585/dom-structure-visualizer" target="_blank" rel="noopener noreferrer">github.com/e8013585/dom-structure-visualizer</a></p>
+      <p>We believe in full transparency. If you have any concerns about privacy, you are welcome to review every line of code.</p>
+    </div>
+
+    <!-- Children's Privacy -->
+    <div class="content-card">
+      <h2>Children's Privacy</h2>
+      <p>Since we do not collect any data from anyone, there is no special concern regarding children's data. The extension is safe for users of all ages.</p>
+    </div>
+
+    <!-- Changes -->
+    <div class="content-card">
+      <h2>Changes to This Policy</h2>
+      <p>If we ever update this privacy policy, we will update the "Last updated" date at the top of this page. Since we do not collect any data, it is unlikely that significant changes will be needed.</p>
+      <p>Any changes to this policy will be reflected in the extension's repository.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="content-card">
+      <h2>Contact</h2>
+      <p>If you have any questions or concerns about this privacy policy, please open an issue on our GitHub repository:</p>
+      <p><a href="https://github.com/e8013585/dom-structure-visualizer/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <p>DOM Structure Visualizer &copy; 2026 — MIT License</p>
+      <p>
+        <a href="https://github.com/e8013585/dom-structure-visualizer" target="_blank" rel="noopener noreferrer">Source Code</a>
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
